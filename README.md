@@ -1,6 +1,6 @@
 # SyntaxSlayer
 
-Context-Aware Documentation Generator for Python and JavaScript projects.
+🗡️ SyntaxSlayer - Context-Aware Documentation Generator | Auto-generate docstrings & README from any codebase using AI | Supports Python, JS, TS | Push docs directly to GitHub | Built with FastAPI + React + Groq (Llama 3.1)
 
 ## Stack
 
